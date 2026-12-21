@@ -1,5 +1,9 @@
 # LINEST for Numorks
 
+Example data menu | Example linest menu
+:---: | :---:
+![Example data menu](./Media/Sreenshot_data.png) | ![Example linest menu](./Media/Screenshot_LINEST.png)
+
 This simple Python script is *supposed* to give additional information about the linear regression (least squares method) of a dataset, including the variances of the coefficients.
 
 > [!Warning]
