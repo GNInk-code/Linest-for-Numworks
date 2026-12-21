@@ -1,4 +1,4 @@
-# Numworks LINEST
+# LINEST for Numorks
 
 This simple Python script is *supposed* to give additional information about the linear regression (least squares method) of a dataset, including the variances of the coefficients.
 
