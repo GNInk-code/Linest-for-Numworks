@@ -60,7 +60,7 @@ void UI::menu_keys(EADK::Keyboard::State keyboardState) {
     }
     if (news){
         this->menu();
-        EADK::Timing::msleep(100);
+        EADK::Timing::msleep(this->timing_delay);
     }
         
-    }
+}

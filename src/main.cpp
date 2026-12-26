@@ -10,7 +10,7 @@ extern const uint32_t eadk_api_level __attribute__((section(".rodata.eadk_api_le
 float data_points[MAX_ROWS][2] = {{1.1, 11}, {2.1, 12}, {3.3, 13}, {4.1, 14}, {5.6, 15}, {6.3, 16}, {7.6, 17}, {8.9, 18}, {9.4, 19}};
 
 void exit() {
-    EADK::Timing::msleep(200);
+    EADK::Timing::msleep(UI::timing_delay);
 }
 
 int main(int argc, char * argv[]) {
@@ -30,13 +30,12 @@ int main(int argc, char * argv[]) {
         }
         if (UI_OBJECT.cursor_element == 0){
             UI_OBJECT.menu_keys(keyboardState);
-        } 
+        }
         else {
             DATA_OBJECT.warning("You've entered into the UI!", "Press `confirm` to quit", true);
             exit();
             return 0;
         }
-        EADK::Timing::msleep(100);
     }
 
     return 0;

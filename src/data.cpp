@@ -2,6 +2,7 @@
 #include "palette.h"
 #include "eadkpp.h"
 #include "misc.h"
+#include "ui.h"
 
 bool data::warning(const char *message_l1, const char *message_l2, bool cancel_confirm) {
     bool confirm = false; // For cursor on ui
@@ -46,7 +47,7 @@ bool data::warning(const char *message_l1, const char *message_l2, bool cancel_c
 
             news = false;
 
-            EADK::Timing::msleep(100);
+            EADK::Timing::msleep(UI::timing_delay);
         }
     }
 }
