@@ -36,10 +36,7 @@ void UI::menu_keys(EADK::Keyboard::State keyboardState) {
 
     // EADK::Keyboard::State keyboardState = EADK::Keyboard::scan();
     if (keyboardState.keyDown(EADK::Keyboard::Key::Ln)) {
-        if (EADK::Screen::Width == 320){
-
-            EADK::Display::drawString("320", EADK::Point(15, 50), false, White, Black);
-        }
+        EADK::Display::drawString("Linest app for Epsilon, GNInk-code", EADK::Point(15, 50), false, White, Black);
     }
     if (keyboardState.keyDown(EADK::Keyboard::Key::Left)){
         if (this->cursor_menu > 0){
@@ -58,6 +55,7 @@ void UI::menu_keys(EADK::Keyboard::State keyboardState) {
         this->cursor_pos = 0;
         news = true;
     }
+    
     if (news){
         this->menu();
         EADK::Timing::msleep(this->timing_delay);

@@ -16,7 +16,7 @@ class UI {
         float data_points[MAX_ROWS][2];
         bool y_intercept;
 
-        static const int timing_delay = 100;
+        static const int timing_delay = 200;
         
         UI(const float data_points[MAX_ROWS][2]) {
             this->cursor_menu = 0;
