@@ -8,7 +8,7 @@
 extern const char eadk_app_name[] __attribute__((section(".rodata.eadk_app_name"))) = "Linest";
 extern const uint32_t eadk_api_level __attribute__((section(".rodata.eadk_api_level"))) = 0;
 
-double data_points[MAX_ROWS][2] = {{1.1, 11}, {2.1, 12}, {3.3, 13}, {4.1, 14}, {5.6, 15}, {6.3, 16}, {7.6, 17}, {8.9, 18}, {9.4, 19}};
+double data_points[MAX_ROWS][2] = {{-1.1, -11}, {0, 0}, {2.1, 12}, {3.3, 13}, {4.1, 14}, {5.6, 15}, {6.3, 16}, {7.6, 17}, {8.9, 18}};
 
 void exit() {
     EADK::Timing::msleep(UI::timing_delay);

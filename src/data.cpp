@@ -183,7 +183,7 @@ void data::editor_keys(EADK::Keyboard::State keyboardState) {
                     UI::Data::data_points[data_point][UI::View::cursor_element -1] = 0.0;
                 }
 
-                double zero[2] = {0, 0};
+                double zero[2] = {0.0, 0.0};
                 if (Misc::countPoint(UI::Data::data_points, UI::Data::number_of_data_p, zero) == UI::Data::number_of_data_p) { // If both columns are only filled with zeros, it will delete the table
                     UI::Data::delete_data();
                 }

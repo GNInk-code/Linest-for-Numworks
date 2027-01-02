@@ -11,6 +11,7 @@ namespace Misc {
     int strlen(const char *s);
 
     double my_round(double x);
+    double my_round(double x, int precision);
     int digitCount(int x);
 
     void drawXCenteredString(const char * text, int x_c, int y, bool largeFont, EADK::Color textColor, EADK::Color backgroundColor);
