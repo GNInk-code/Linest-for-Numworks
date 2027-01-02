@@ -4,47 +4,31 @@
 #include "eadkpp.h"
 #define MAX_ROWS 50
 
-class UI {
-    public:
-        //class variables
-        int cursor_menu;
-        int cursor_element;
-        int cursor_pos;
-
-        int table_shift;
-
-        float data_points[MAX_ROWS][2];
-        bool y_intercept;
-
-        static const int timing_delay = 200;
-        
-        UI(const float data_points[MAX_ROWS][2]) {
-            this->cursor_menu = 0;
-            this->cursor_element = 0;
-            this->cursor_pos = 0;
-
-            this->table_shift = 0;
-
-            this->y_intercept = true;
-
-            for (int row=0; row<MAX_ROWS; row++){
-                for (int element=0; element<2; element++){
-                    this->data_points[row][element] = data_points[row][element];
-                };
-            };
-        };
-
-        void top_banner() const;
-        void menu();
-        void menu_keys(EADK::Keyboard::State keyboardState);
+namespace UI {
+    //class variables
+    namespace View {
+        extern int cursor_menu;
+        extern int cursor_element;
+        extern int cursor_pos;
     
-    private:
-        
-        int color_index_DATA;
-        int color_index_GRAPH;
-        int color_index_LINEST;
+        extern int table_shift;
+    }
+    namespace Data {
+        extern double data_points[MAX_ROWS][2];
+        extern int number_of_data_p;
+        extern bool y_intercept;
 
-        bool news;
+        void set_data(const double data_points_new[MAX_ROWS][2], int number_of_data_points);
+        void delete_data();
+        void delete_dataPoint(int index);
+    }
+
+    static const int timing_delay = 200;
+
+    void top_banner();
+    void menu();
+    void menu_keys(EADK::Keyboard::State keyboardState);
+
 };
 
 #endif
