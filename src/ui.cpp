@@ -33,7 +33,7 @@ namespace UI::Data {
         if (index < number_of_data_p) {
             for (int i=index; i < number_of_data_p -1; i++){
                 data_points[i][0] = data_points[i+1][0];
-                data_points[i][0] = data_points[i+1][0];
+                data_points[i][1] = data_points[i+1][1];
             }
         }
         number_of_data_p --;

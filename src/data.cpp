@@ -3,7 +3,6 @@
 #include "eadkpp.h"
 #include "misc.h"
 #include "ui.h"
-#include <cstdio>
 
 bool data::warning(const char *message_l1, const char *message_l2, bool cancel_confirm) {
     bool confirm = false; // For cursor on ui
